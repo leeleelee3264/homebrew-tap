@@ -1,6 +1,6 @@
 cask "spyhop" do
-  version "2.1.7"
-  sha256 "5e913eb45b91cbcd8916775d22e48a463bfab7da6db804c70c7ed8282f0c0a55"
+  version "2.1.8"
+  sha256 "ee12f254ef8ece779f4594be5fe802ff41df48954ba395db18e08d6822127677"
 
   url "https://github.com/leeleelee3264/spyhop/releases/download/v#{version}/Spyhop-#{version}.dmg"
   name "Spyhop"
